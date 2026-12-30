@@ -1,7 +1,7 @@
 # PDF Question-Answering RAG Application
 Upload one or more PDFs and ask questions. Answers come with file and page references.
 
-** Live Demo:** https://aneesdocumind-rag-pdf-chatbot.streamlit.app/
+**Live Demo:**  https://aneesdocumind-rag-pdf-chatbot.streamlit.app/
 
 ## Architecture
 PDF -> pypdf (text per page) -> chunks (800 chars, 150 overlap) -> MiniLM embeddings -> FAISS
