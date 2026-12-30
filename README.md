@@ -1,6 +1,8 @@
 # PDF Question-Answering RAG Application
 Upload one or more PDFs and ask questions. Answers come with file and page references.
 
+** Live Demo:** https://aneesdocumind-rag-pdf-chatbot.streamlit.app/
+
 ## Architecture
 PDF -> pypdf (text per page) -> chunks (800 chars, 150 overlap) -> MiniLM embeddings -> FAISS
 Question -> embedding -> top 4 chunks from FAISS -> Groq LLM (context-only prompt) -> answer + sources
@@ -41,7 +43,9 @@ Open http://localhost:8501. Get a free key at https://console.groq.com/keys and 
 
 ## Author
 Muhammad Anees, AI & Data Science student
+
 GitHub: https://github.com/aneessheikh1590-glitch
+
 Email: aneessheikh1590@gmail.com
 
 ## Google Colab
